@@ -2,43 +2,30 @@
 
 [Русская версия](telegram-automation-case-ru.md)
 
-**Status (18 November 2026):** Public Telegram demo available; individual features have different verification levels. This is a self-directed portfolio project, **not a commissioned client delivery**.
+**Evidence updated December 10, 2026:** self-initiated portfolio project using AI-assisted development, not a commissioned client delivery.
 
-**Try:** [Open the Telegram bot](https://t.me/Inna_Automation_2026_bot) and send `/demo` (market comparison), `/about` (overview), or `/start` (bilingual intake).
+**Try:** [Open the Telegram bot](https://t.me/Inna_Automation_2026_bot). Commands: `/demo` (market comparison), `/rats` (correlation experiment), `/about` (overview), `/start` (bilingual intake).
 
 ## Business problem
 
-Small teams often need to collect structured requests, connect external data and turn repetitive reporting into a short, actionable summary. This demonstration combines those steps in a Telegram interface.
+Teams need to collect structured requests, connect external data and turn repetitive reporting into accessible summaries. This demonstration combines those steps in Telegram.
 
-## Implemented design
+## Architecture and my role
 
-- Bilingual English/Russian, five-question intake and consent-oriented lead workflow.
-- Cached Bitcoin versus S&P 500 comparison using external market data, a chart and an AI-assisted summary.
-- Cloudflare Worker backend, D1 storage and scheduled refresh to avoid triggering data/API/AI work on each visitor request.
-- Input validation, bounded resource use and fallback behavior for missing data or model responses.
+- Bilingual five-question intake designed to obtain explicit consent before forwarding a lead.
+- Cached Bitcoin and S&P 500 comparison, chart, and AI-assisted interpretation.
+- NYC 311 rat-sighting complaint counts combined with market data in a playful correlation experiment.
+- Telegram Bot API, Cloudflare Workers, D1/SQL, external APIs and Workers AI; scheduled refresh, caching, bounded retries and fallback behavior.
+- My role: product/workflow design, AI-assisted implementation, integration, deployment configuration and acceptance testing.
 
-## Evidence and limits
+## Verified example and limitations
 
-- Earlier real Telegram screenshots confirmed the BTC/S&P 500 `/demo` flow and the `/about` profile buttons. This is historical evidence, not a fresh end-to-end acceptance test.
-- The NYC Rat Index extension was implemented and locally tested (44/44 tests), but its corrected Cron-backfill bundle **has not been confirmed live**. Do not treat `/rats` as an accepted feature.
-- No verified customer revenue, lead-conversion metrics, sales uplift or production SLA are claimed.
-- Market comparisons are illustrative, **not investment advice**. Correlation is not evidence of prediction or causation.
+On December 9, 2026, following a refresh timeout fix and manual scheduled run, the updated English Rat Index report was observed in Telegram: 1,352 complaint reports (Nov 9–Dec 7), 19 matched daily changes, Pearson r = −0.16 with BTC and +0.34 with S&P 500.
 
-## What a prospective client can verify
+The figures describe complaints, not individual animals. Correlation is not causation or evidence of predictive performance. The next new-date automatic refresh, Russian Rat Index rendering and full lead-intake journey remain to be verified. Earlier Telegram screenshots confirmed the market chart and profile buttons; not a new end-to-end test. No customer revenue, conversion, ROI or SLA claimed.
 
-| Check | How to evaluate | Evidence status |
-| --- | --- | --- |
-| Market-data demonstration | Open the bot and send `/demo`; inspect the dated BTC/S&P 500 chart and narrative | Previously observed in real Telegram; current response not retested |
-| Product overview | Send `/about` and inspect the displayed profile links | Previously observed in a real Telegram screenshot |
-| Bilingual intake | Send `/start` and review the five-question workflow and consent step | Implemented in source; full current live journey not independently accepted |
-| NYC Rat Index | Send `/rats` only after the corrected bundle is deployed and the cache is populated | **Not accepted live** |
+## Transferable deliverables
 
-The demonstration does not require a prospective client to share confidential business information. For a paid engagement, acceptance criteria, data handling, external API terms and ongoing operating costs would be agreed before implementation.
+Discovery and acceptance criteria; bot conversation design; API integration; cached data pipelines; failure handling; QA and handover. Possible adaptations include sales and operational reporting, CRM intake and inventory alerts. Third-party API terms, privacy, access and operating costs require separate agreement.
 
-## Transferable client deliverables
-
-Discovery and acceptance criteria; bot conversation design; API integration; cached data pipeline; failure handling; QA and handover. Payment integrations, third-party APIs and legal/compliance requirements must be scoped separately.
-
-**Project contact:** [Personal website](https://inna-kashtanova.com/) · [LinkedIn](https://www.linkedin.com/in/pminnaka/).
-
-*This page is public GitHub portfolio documentation, not proof that the separate Hostinger website, LinkedIn Featured or Upwork portfolio has been updated.*
+[Website](https://inna-kashtanova.com/) · [LinkedIn](https://www.linkedin.com/in/pminnaka/)
