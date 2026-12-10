@@ -6,13 +6,14 @@ I combine a B2B client-facing career spanning 19 years (since 2007), including r
 
 I help businesses turn repetitive work and disconnected data into practical automated workflows — from Telegram bots and API-connected reports to AI-assisted MVPs.
 
-### 🤖 Try my Telegram automation demo
+### 🤖 Discuss your automation project or explore the demo
 
 **[Open Inna's Automation Assistant](https://t.me/Inna_Automation_2026_bot)**
 
-- `/demo` — cached Bitcoin and S&P 500 comparison, chart and AI-assisted explanation.
-- `/rats` — a playful NYC 311 complaint-data correlation experiment. An updated English report was verified on December 9, 2026 after a refresh fix and manual scheduled run.
-- `/start` — bilingual project intake designed to collect consent before forwarding an enquiry; full live intake acceptance remains to be verified.
+- `/start` — tell me what you need to automate; a bilingual intake designed to collect consent before forwarding an enquiry. Full live intake acceptance remains to be verified.
+- `/about` — my experience, professional profiles and service information.
+- `/demo` — cached Bitcoin and S&P 500 comparison, chart and AI-assisted explanation, as an example of automated reporting.
+- `/rats` — an optional, playful NYC 311 complaint-data correlation experiment. An updated English report was verified on December 9, 2026 after a refresh fix and manual scheduled run.
 
 **Architecture:** Telegram Bot API · Cloudflare Workers · D1/SQL · Workers AI · external APIs · scheduled refresh and caching.
 
